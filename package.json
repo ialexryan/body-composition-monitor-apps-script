@@ -1,0 +1,10 @@
+{
+  "name": "fitbit-cut-monitor-apps-script",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "oauth:google-health": "node scripts/google_health_oauth.mjs",
+    "remote:run": "node scripts/run_apps_script.mjs",
+    "test": "node --test"
+  }
+}
